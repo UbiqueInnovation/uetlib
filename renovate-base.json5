@@ -11,6 +11,13 @@
         "github>UbiqueInnovation/uetlib:renovate-migration.json5"
     ],
     "configMigration": true,
+    "hostRules": [
+        {
+            "matchHost": "https://artifactory.ubique.ch/",
+            "username": "mend-renovate",
+            "token": "{{ secrets.UBIQUE_ARTIFACTORY_TOKEN }}"
+        }
+    ],
     "minimumReleaseAge": "7 days",
     "enabledManagers": [
         "maven",
@@ -63,6 +70,14 @@
         }
     ],
     "packageRules": [
+        {
+            "matchDatasources": [
+                "maven"
+            ],
+            "registryUrls": [
+                "https://artifactory.ubique.ch/artifactory/ubique"
+            ]
+        },
         {
             "matchUpdateTypes": [
                 "major",
