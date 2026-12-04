@@ -33,12 +33,5 @@
             "ignoreUnstable": false,
             "allowedVersions": "/^\\d+\\.\\d+\\.\\d+(?:-\\d{4}\\.\\d+\\.\\d+)?$/"
         }
-    ],
-    "hostRules": [
-        {
-            "matchHost": "https://artifactory.ubique.ch/",
-            "username": "mend-renovate",
-            "token": "{{ secrets.UBIQUE_ARTIFACTORY_TOKEN }}"
-        }
     ]
 }
